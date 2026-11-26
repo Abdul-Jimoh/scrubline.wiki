@@ -1,0 +1,1 @@
+Scrubline wiki: review configuration for Qodo lives on the .pr_agent.toml page.
